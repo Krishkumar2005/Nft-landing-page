@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #0a0a0f;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Purple glow blobs */
+.glow-purple {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(120, 40, 200, 0.45) 0%, transparent 70%);
+  pointer-events: none;
+  filter: blur(40px);
+}
+
+.glow-violet {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(88, 28, 220, 0.35) 0%, transparent 70%);
+  pointer-events: none;
+  filter: blur(60px);
+}
+
+/* Heading font */
+h1, h2, h3, h4, h5 {
+  font-family: 'Urbanist', sans-serif;
+  font-weight: 800;
+}
+
+/* NFT Card hover */
+.nft-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.nft-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Purple CTA button */
+.btn-purple {
+  background: #7c3aed;
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 9px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+  display: inline-block;
+  text-align: center;
+}
+.btn-purple:hover {
+  background: #6d28d9;
+  transform: translateY(-1px);
+}
+
+.btn-purple-sm {
+  background: #7c3aed;
+  color: #fff;
+  font-weight: 600;
+  font-size: 11px;
+  padding: 6px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-block;
+}
+.btn-purple-sm:hover {
+  background: #6d28d9;
+}
+
+/* Countdown timer boxes */
+.timer-box {
+  background: #1a0a2e;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  border-radius: 6px;
+  padding: 8px 10px;
+  text-align: center;
+  min-width: 48px;
+}
+
+/* Gradient text */
+.gradient-purple {
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section dark card */
+.dark-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb { background: #7c3aed; border-radius: 2px; }
+
+/* Tag label */
+.tag-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a855f7;
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  background: rgba(168, 85, 247, 0.08);
+  padding: 3px 10px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+/* Artist avatar ring */
+.avatar-ring {
+  border: 2px solid #7c3aed;
+  border-radius: 50%;
+  padding: 2px;
+}
+
+/* Bottom gradient banner */
+.community-section {
+  background: linear-gradient(135deg, #1a0640 0%, #0f0320 50%, #1a0640 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.community-section::before {
+  content: '';
+  position: absolute;
+  top: -60%;
+  left: -20%;
+  width: 80%;
+  height: 200%;
+  background: radial-gradient(ellipse, rgba(124,58,237,0.3) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+/* Hero purple glow bg */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 70% at 70% 50%, rgba(100,30,180,0.4) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 50% at 85% 30%, rgba(140,50,220,0.3) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Section purple bottom glow */
+.section-glow {
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 300px;
+  background: radial-gradient(ellipse, rgba(100,30,180,0.25) 0%, transparent 70%);
+  pointer-events: none;
+  filter: blur(20px);
+}
+
+/* Trending row separator */
+.row-sep {
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Footer link */
+.footer-link {
+  color: rgba(255,255,255,0.4);
+  font-size: 12px;
+  transition: color 0.2s;
+  cursor: pointer;
+}
+.footer-link:hover {
+  color: #fff;
+}
+
+/* NFT image placeholder */
+.nft-img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Animated pulse for live badge */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.pulse-dot {
+  animation: pulse-dot 1.5s ease-in-out infinite;
+}
+
+/* Bid countdown colon */
+.colon {
+  color: rgba(255,255,255,0.3);
+  font-size: 18px;
+  font-weight: 700;
+  padding-bottom: 4px;
+}
